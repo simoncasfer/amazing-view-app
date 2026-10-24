@@ -376,7 +376,7 @@ codigo_map = {
     "Amazing 2BR | Rooftop Pool + Gym | Near San Isidro": "1006 (Surquillo)",
     "Elegant Designer 1BR | Near San Isidro": "307 (Magdalena)",
     "Modern 1BR w/ Pool & Gym Near Miraflores": "508",
-    "Apartamento de diseño + balcón · Cerca San Isidro": "2105 (Jesus Maria)",
+    "Luxury Apart + Pool · Near San Isidro": "2105 (Jesus Maria)",
     "Amazing View + Pool + Gym - Barranco & Miraflores": "1103",
     "Amazing View 2 + Pool + Gym- Barranco & Miraflores": "1003",
     "Amazing View 3 + Pool + Gym- Barranco & Miraflores": "1415",
@@ -390,9 +390,9 @@ codigo_map = {
     "Despierta frente al mar · 2 hab, piscina y sauna": "1303 (San Miguel)",
     "Casa increible con AC + Jardín + Centrico": "Casa de Tarapoto",
     "Familiar 3 hab, 2 baños y vista · Pueblo Libre": "2007 (Pueblo Libre)",
-    "Amplio apartamento 2 hab, 2 baños · Lince céntrico": "401 (Canevaro)",
+    "Amplio apartamento 2 hab · Lince céntrico": "401 (Canevaro)",
     "Diseño con balcón y vista · 1BR cerca San Isidro": "1103 Botanika (Jesús María)",
-    "Vista al mar | Piscina | 2 hab | San Bartolo": "302 MIRA (San Bartolo)"
+    "Vista al mar | Piscina | Cochera | San Bartolo": "302 MIRA (San Bartolo)"
 }
 
 if "Anuncio" in df.columns:
