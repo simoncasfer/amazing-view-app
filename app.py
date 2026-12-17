@@ -392,7 +392,10 @@ codigo_map = {
     "Familiar 3 hab, 2 baños y vista · Pueblo Libre": "2007 (Pueblo Libre)",
     "Amplio apartamento 2 hab · Lince céntrico": "401 (Canevaro)",
     "Diseño con balcón y vista · 1BR cerca San Isidro": "1103 Botanika (Jesús María)",
-    "Vista al mar | Piscina | Cochera | San Bartolo": "302 MIRA (San Bartolo)"
+    "Vista al mar | Piscina | Cochera | San Bartolo": "302 MIRA (San Bartolo)",
+    "Amazing View 6 + Pool + Gym- Barranco & Miraflores": "1104",
+    "Moderno 1BR en Residencial San Felipe": "501 (San Felipe)",
+    "Depa con vista al mar y piscina · San Bartolo": "410 (San Bartolo)"
 }
 
 if "Anuncio" in df.columns:
@@ -402,6 +405,7 @@ if "Anuncio" in df.columns:
     orden_deseado = [
         "1415",
         "1716",
+        "1104",
         "1103",
         "1003",
         "1008",
@@ -418,9 +422,11 @@ if "Anuncio" in df.columns:
         "1402 (San Isidro)",
         "1101 Castilla (Lince)",
         "401 (Canevaro)",
+        "501 (San Felipe)",
         "1303 (San Miguel)",
         "2007 (Pueblo Libre)",
         "302 MIRA (San Bartolo)",
+        "410 MIRA (San Bartolo)"
         "SIN CODIGO" # Lo dejamos al final por si algún día entra un depa nuevo
     ]
     df["Codigo_corto"] = pd.Categorical(df["Codigo_corto"], categories=orden_deseado, ordered=True)
